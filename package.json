@@ -39,7 +39,8 @@
     "LICENSE",
     "SECURITY.md",
     "CHANGELOG.md",
-    "CONTRIBUTING.md"
+    "CONTRIBUTING.md",
+    "package.json"
   ],
   "bugs": {
     "url": "https://github.com/rogerchappel/run-artifact-index-skill/issues"
